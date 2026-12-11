@@ -57,3 +57,7 @@ To become a skilled Data Scientist by continuously learning, building projects, 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ImadHaider&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ImadHaider&layout=compact&theme=tokyonight)
+
+## Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=ImadHaider&theme=tokyonight)
